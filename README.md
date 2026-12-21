@@ -4,7 +4,7 @@ EDA da mortalidade por lesão autoprovocada × porte e PIB per capita nos munic�
 # Mortalidade por lesão autoprovocada nos municípios brasileiros (2019–2023)
 
 **MVP — Análise de Dados e Boas Práticas · PUC-Rio**
-**Autor:** Mateus [sobrenome] · **Matrícula:** [matrícula] · **Data:** dezembro/2026
+**Autor:** Mateus Reis · **Matrícula:** 4052026001725 · **Data:** dezembro/2026
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](LINK_DO_COLAB)
 
