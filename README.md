@@ -6,7 +6,7 @@ EDA da mortalidade por lesão autoprovocada × porte e PIB per capita nos munic�
 **MVP — Análise de Dados e Boas Práticas · PUC-Rio**
 **Autor:** Mateus Reis · **Matrícula:** 4052026001725 · **Data:** dezembro/2026
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](LINK_DO_COLAB)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1cj-D3caiXYs4-qdcT87_vUbbicSAyEMd?usp=sharing)
 
 ## Sobre o projeto
 
